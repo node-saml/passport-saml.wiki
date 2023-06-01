@@ -6,3 +6,5 @@ Please see the following existing comments about things you might need to check 
 
 * https://github.com/node-saml/passport-saml/pull/840#issuecomment-1397272720
 * https://github.com/node-saml/passport-saml/issues/863#issuecomment-1572095230
+
+See comment from https://github.com/node-saml/passport-saml/discussions/671#discussioncomment-5261103 to see how to spot from `authnresponse` what sort of signatures it has and possibilities to configure `@node-saml/passport-saml` / `@node-saml/node-saml` if IdP configuration management is not an option for you or if you rather modify SP configuration.
